@@ -1,0 +1,59 @@
+/* ===== Глобальные переменные темы ===== */
+:root {
+  --bg: #f5f6fa;
+  --card: #ffffff;
+  --text: #222;
+  --muted: #666;
+  --border: #ddd;
+  --brand: #4f7cfe;
+  --brand-700: #335ed8;
+  --danger: #ef4444;
+  --shadow: 0 6px 16px rgba(0,0,0,.08);
+}
+
+/* ===== Базовые сбросы и каркас ===== */
+* { box-sizing: border-box; }
+
+html, body, #app { height: 100%; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.45;
+}
+
+/* НЕ центрируем всё приложение (убираем дефолт Vite) */
+#app {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: initial;
+}
+
+/* Ссылки и кнопки — нейтральные */
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+button {
+  font-family: inherit;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Утилиты */
+.muted { color: var(--muted); }
+
+/* Опционально: контейнер страниц по умолчанию */
+.page {
+  min-height: 100%;
+  padding: 24px;
+  background: var(--bg);
+}

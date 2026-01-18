@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build / dist folders (Vue/Vite)
+dist/
+build/
+.output/
+.nuxt/
+public/dist/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.production.local
+
+# Logs and temp
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary / cache
+.cache/
+.temp/
